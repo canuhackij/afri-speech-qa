@@ -25,7 +25,11 @@ class Issue:
 
 
 def _number(value: Any) -> bool:
-    return isinstance(value, (int, float)) and not isinstance(value, bool) and math.isfinite(value)
+    return (
+        isinstance(value, (int, float))
+        and not isinstance(value, bool)
+        and (not isinstance(value, float) or math.isfinite(value))
+    )
 
 
 def validate_record(record: Any, line: int, overlap_tolerance: float = 0.08) -> list[Issue]:
