@@ -1,0 +1,4 @@
+{"audio_id":"sample-001","language":"ha-NG","duration_seconds":4.2,"segments":[{"start":0.12,"end":1.35,"text":"Sannu, ya aiki?","speaker_id":"speaker-1"},{"start":1.48,"end":3.7,"text":"Lafiya lau, na gode.","speaker_id":"speaker-2"}]}
+{"audio_id":"sample-002","language":"yo-NG","duration_seconds":3.4,"segments":[{"start":0.0,"end":1.1,"text":"E kaaro.","speaker_id":"speaker-1"},{"start":1.08,"end":2.9,"text":"E se, bawo ni?","speaker_id":"speaker-2"}]}
+{"audio_id":"sample-003","language":"en-NG","duration_seconds":2.6,"segments":[{"start":0.3,"end":1.7,"text":"Please send the updated schedule.","speaker_id":"speaker-1"}]}
+
